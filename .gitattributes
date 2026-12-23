@@ -1,0 +1,4 @@
+# Los .bat necesitan saltos de linea de Windows (CRLF). "-text" hace que Git los
+# guarde tal cual: si los convirtiera a LF, el boton de descarga de GitHub
+# entregaria un archivo que puede fallar en Windows.
+*.bat -text

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+reportes/
+.env
+ejemplos/empresa.db
+empresa_ejemplo.db
+# Apuntes personales de estudio
+GUIA.md
